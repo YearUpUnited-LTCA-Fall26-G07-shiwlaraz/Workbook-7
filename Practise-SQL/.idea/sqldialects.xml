@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="SqlDialectMappings">
+    <file url="file://$PROJECT_DIR$/basic-queries/01_table_name.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/basic-queries/02_product_list.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/basic-queries/03_products_by_price.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/basic-queries/04_low_price_products.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/basic-queries/05_products_in_stock.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/basic-queries/06_products_multiple_sort.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/basic-queries/07_backorder_products.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/basic-queries/08_category_table.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/basic-queries/09_category_list.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/basic-queries/10_seafood_products.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/basic-queries/11_employee_names.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/basic-queries/12_employee_managers.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/basic-queries/13_distinct_job_titles.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/basic-queries/14_employees_by_salary.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/basic-queries/15_supplier_list.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/basic-queries/16_tokyo_traders_products.sql" dialect="GenericSQL" />
+  </component>
+</project>
