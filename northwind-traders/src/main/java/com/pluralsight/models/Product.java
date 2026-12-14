@@ -3,10 +3,10 @@ package com.pluralsight.models;
 public class Product {
     private int ProductID;
     private String ProductName;
-    private int UnitPrice;
+    private double UnitPrice;
     private int UnitsInStock;
 
-    public Product(int productID, String productName, int unitPrice, int unitsInStock) {
+    public Product(int productID, String productName, double unitPrice, int unitsInStock) {
         ProductID = productID;
         ProductName = productName;
         UnitPrice = unitPrice;
@@ -30,11 +30,11 @@ public class Product {
         ProductName = productName;
     }
 
-    public int getUnitPrice() {
+    public double getUnitPrice() {
         return UnitPrice;
     }
 
-    public void setUnitPrice(int unitPrice) {
+    public void setUnitPrice(double unitPrice) {
         UnitPrice = unitPrice;
     }
 
